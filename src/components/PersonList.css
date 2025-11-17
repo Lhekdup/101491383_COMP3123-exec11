@@ -1,0 +1,82 @@
+/* Wrapper */
+.container {
+  width: 90%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Page title */
+.title {
+  background: #4caf50;
+  color: black;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  border-radius: 8px;
+}
+
+/* Each user card */
+.card {
+  background: #3f95a8;
+  margin-top: 30px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+}
+
+/* Top header strip */
+.card-header {
+  background: #2b7b8a;
+  color: black;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: left;
+}
+
+/* Layout of image + details */
+.card-content {
+  display: flex;
+  padding: 20px;
+}
+
+/* Left photo column */
+.card-image {
+  width: 180px;
+  text-align: center;
+  margin-right: 30px;
+}
+
+.card-image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Blue Details button */
+.details-btn {
+  padding: 10px 20px;
+  background: #0b63c5;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.details-btn:hover {
+  background: #084a93;
+}
+
+/* Right details column */
+.card-details {
+  flex: 1;
+  color: black;
+  font-size: 16px;
+}
+
+.card-details p {
+  margin: 6px 0;
+}
